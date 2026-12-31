@@ -1,0 +1,6 @@
+/target/
+/windows/**/bin/
+/windows/**/obj/
+/.vs/
+*.user
+/keyboard-report.json
